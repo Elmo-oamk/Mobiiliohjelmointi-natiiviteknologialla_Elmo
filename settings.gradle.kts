@@ -22,6 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Heart rate limits"
+rootProject.name = "Electricity price"
 include(":app")
- 

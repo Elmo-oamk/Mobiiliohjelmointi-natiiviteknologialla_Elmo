@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.heartratelimits"
+    namespace = "com.example.electricityprice"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.heartratelimits"
+        applicationId = "com.example.electricityprice"
         minSdk = 37
         targetSdk = 37
         versionCode = 1
